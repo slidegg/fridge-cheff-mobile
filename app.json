@@ -1,0 +1,39 @@
+{
+  "expo": {
+    "name": "Fridge Cheff",
+    "slug": "fridge-cheff",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "icon": "./assets/icon.png",
+    "scheme": "fridge-cheff",
+    "splash": {
+      "backgroundColor": "#15100C",
+      "resizeMode": "contain"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "gr.raiseperform.fridgecheff"
+    },
+    "android": {
+      "package": "gr.raiseperform.fridgecheff",
+      "adaptiveIcon": {
+        "backgroundColor": "#15100C"
+      }
+    },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Fridge Cheff needs access to your photos to scan ingredients.",
+          "cameraPermission": "Fridge Cheff needs camera access to photograph your ingredients."
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
